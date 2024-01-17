@@ -3,7 +3,7 @@
 ## Wichtige Vorraussetzungen 
 Für das Model für dass das Widget verwendet werden soll müssen Modelresourcen frei und unbenutzt sein.
 ### Globale Variablen
-Die Globale Variable **GV1** ist immer erforderlich für den **1st Coder 12-Key**.
+Die Globale Variable **GV1** ist immer erforderlich für den **1st Coder 12-Key**.<br>
 Die Globale Variable **GV2** ist immer dann erforderlich wenn zusätzlich noch der **2nd Coder 2-Key** eingesetzt werden soll.
 
 ### Logische Schalter
