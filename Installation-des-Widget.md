@@ -1,5 +1,6 @@
 ## Voraussetzung 
 Zur Installation ist eine ausreichend große Speicherkarte im das Widget und die benötigten Bilddateien (**PNG**) zu speichern.
+Ich empfehle mindestens 1024KB (1 MB) freien Speicher auf der SD-Karte für das Widget zu haben.
 
 ## Installation und Einrichtung
 Erstellt ein Verzeichnis auf der SD-Karte euerer Radiomaster 
