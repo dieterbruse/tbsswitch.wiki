@@ -23,11 +23,11 @@ Wähle diese Eintrag um das Widget für das Benedini Soundmodul hinzu zu fügen.
 
 ## Konfiguration des Widget
 Nachdem das Widget erfolgreich in deine Screen eingefügt wurde, wird nun eine Konfiguration abgefragt.
-**Border** beschreibt die Farbe mit welcher der Rand des Button gezeichnet wird.
-**SelectedBorder** beschreibt die Farbe mit welcher der Rand des Button gezeichnet wird wenn er ausgewählt wurde.
-**ButtonColor** beschreibt die Farbe die ein Button im Normalzustand (nicht gedrückt) hat.
-**PressedColor** beschreibt die Farbe mit der ein Button hervorgehoben wird, wenn er aktiv/gerdückt ist.
-**SecondCoder12Key** Mit dem aktivieren wird ein "2. Kanal" für den **2nd Coder 2-Key" ansteuerbar gemacht und es wird eine zweite Seite mit Button angezeigt.
+- **Border** beschreibt die Farbe mit welcher der Rand des Button gezeichnet wird.
+- **SelectedBorder** beschreibt die Farbe mit welcher der Rand des Button gezeichnet wird wenn er ausgewählt wurde.
+- **ButtonColor** beschreibt die Farbe die ein Button im Normalzustand (nicht gedrückt) hat.
+- **PressedColor** beschreibt die Farbe mit der ein Button hervorgehoben wird, wenn er aktiv/gerdückt ist.
+- **SecondCoder12Key** Mit dem aktivieren wird ein "2. Kanal" für den **2nd Coder 2-Key" ansteuerbar gemacht und es wird eine zweite Seite mit Button angezeigt.
 
 ![Konfiguration](https://github.com/dieterbruse/tbsswitch/raw/main/Screenshoots/screen-2024-01-17-070807.jpg)
 
